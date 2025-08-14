@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Book Reading Website</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-badge" aria-hidden="true"></span>
+        <span>E-Book<span style="font-weight:300"> Reader</span></span>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a class="active" href="#">Home</a>
+        <a href="#">Library</a>
+        <a href="#">Categories</a>
+        <a href="#">Plans</a>
+        <a href="#">Career</a>
+        <a href="#">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Decorative ribbons like the picture -->
+  <div class="ribbon-left" aria-hidden="true"></div>
+  <div class="ribbon-right" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero" aria-label="Welcome">
+      <!-- LEFT: Login Card -->
+      <div class="card">
+        <p class="welcome">Welcome</p>
+
+        <div>
+          <label for="user">Username</label>
+          <input class="input" id="user" name="user" type="email" placeholder="you@example.com" autocomplete="username" />
+        </div>
+
+        <div>
+          <label for="pass">Password</label>
+          <input class="input" id="pass" name="pass" type="password" placeholder="••••••••" autocomplete="current-password" />
+        </div>
+
+        <div class="row">
+          <label class="checkbox">
+            <input type="checkbox" /> <span>Remember</span>
+          </label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button class="btn" type="button">Submit</button>
+
+        <div style="margin-top:6px; font-size:12.5px; color:#738091;">
+          New here? <a href="#" style="color:var(--brand-dark); text-decoration:none;">Create a free account</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Illustration -->
+      <div class="ill-wrap">
+        <svg viewBox="0 0 760 520" width="100%" height="100%" aria-label="Books illustration">
+          <rect x="60" y="410" width="640" height="22" rx="10" fill="#d9e3ea"/>
+          <rect x="180" y="120" width="400" height="280" rx="12" fill="#0f9fa3"/>
+          <circle cx="210" cy="150" r="6" fill="#eaf2f8"/>
+          <circle cx="232" cy="150" r="6" fill="#eaf2f8"/>
+          <circle cx="254" cy="150" r="6" fill="#eaf2f8"/>
+          <rect x="205" y="170" width="350" height="200" rx="6" fill="#ffffff"/>
+          <rect x="360" y="200" width="40" height="40" rx="6" fill="#eaf2f8" stroke="#9cc9cc"/>
+          <path d="M368 200 v-12 a12 12 0 0 1 24 0 v12" fill="none" stroke="#9cc9cc" stroke-width="6"/>
+          <text x="380" y="290" text-anchor="middle" font-size="36" font-weight="700" fill="#0f9fa3" letter-spacing="6">WELCOME</text>
+          <g transform="translate(520,345)">
+            <rect x="-60" y="0" width="160" height="16" rx="8" fill="#a7d8db"/>
+            <rect x="-40" y="-22" width="140" height="16" rx="8" fill="#ffd866"/>
+            <rect x="-20" y="-44" width="120" height="16" rx="8" fill="#bde0fe"/>
+            <rect x="-10" y="-66" width="110" height="16" rx="8" fill="#d3f9d8"/>
+          </g>
+          <g transform="translate(310,360)">
+            <ellipse cx="60" cy="72" rx="120" ry="18" fill="#cfd9e3" opacity=".6"/>
+            <rect x="0" y="18" width="160" height="18" rx="9" fill="#0f9fa3"/>
+            <circle cx="24" cy="-8" r="14" fill="#f0ad64"/>
+            <rect x="12" y="4" width="110" height="22" rx="6" fill="#ffd866"/>
+          </g>
+        </svg>
+        <svg class="plant" width="140" height="90" viewBox="0 0 140 90" aria-hidden="true">
+          <path d="M10 80 C 12 40, 48 36, 70 80 Z" fill="#d3f9d8"/>
+          <path d="M70 80 C 88 36, 128 40, 130 80 Z" fill="#a7d8db"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.querySelector('.btn').addEventListener('click', () => {
+      const u = document.getElementById('user').value.trim();
+      alert(u ? `Welcome back, ${u}!` : 'Logged in!');
+    });
+  </script>
+</body>
+</html>
+    

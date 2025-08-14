@@ -1,0 +1,60 @@
+/* ====== NAVIGATION BAR ====== */
+.nav{
+  position: fixed;
+  top:0; left:0; right:0;
+  height:72px;
+  background:#fff;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:10;
+}
+
+.nav-inner{
+  width:min(1180px, 92vw);
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.logo{
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+  font-weight:600;
+}
+
+.logo-badge{
+  width:28px; 
+  height:28px; 
+  border-radius:50%;
+  background: conic-gradient(from 210deg, #ff5a5f, #ffb703, #00c2ff, #38b000, #ff5a5f);
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+.menu{ 
+  margin-left:auto; 
+  display:flex; 
+  gap:28px; 
+}
+
+.menu a{
+  position:relative;
+  text-decoration:none; 
+  color:#475467; 
+  font-weight:500; 
+  font-size:14.5px;
+  padding:10px 2px;
+}
+
+.menu a.active::after,
+.menu a:hover::after{
+  content:"";
+  position:absolute; 
+  left:0; right:0; 
+  bottom:-8px;
+  height:3px; 
+  border-radius:999px; 
+  background:#ff5a5f;
+}
